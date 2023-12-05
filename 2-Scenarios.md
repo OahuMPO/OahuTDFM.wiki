@@ -43,7 +43,9 @@ To use a different SE data file, change this parameter:
 
 <img width="534" alt="image" src="https://github.com/Caliper-Corporation/OahuTDFM/assets/10221750/6672034e-e5bc-4cde-9710-1134b2013688">
 
-It is extremely rare that you would need to change other parameters in this model. Note that highway and transit projects are specified in the project list csv files:
+It is extremely rare that you would need to change other parameters in this model. 
+
+Note that the highway and transit projects are specified in the project list csv files. These must be manually added to the scenario folder you created (e.g. scenarios\test):
 
 <img width="169" alt="image" src="https://github.com/Caliper-Corporation/OahuTDFM/assets/10221750/678d23f6-ed17-4194-b402-88158dbfc7fa">
 
