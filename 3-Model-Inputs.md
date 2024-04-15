@@ -16,6 +16,8 @@ PostedSpeed | Posted Speed
 HCMMedian | Median type
 DTWB | Which access modes can use the link. D: Drive T: Transit W: Walk B: Bike
 HOV | HOV status
+TollType | "Free" (no toll), "HOT", or "Toll"
+TollRate | Toll rate ($/mi) to use the link
 AB_LANEAM | Forward # of Lanes in the AM Period
 BA_LANEAM | Reverse # of Lanes in the AM Period
 AB_LANEPM | Forward # of Lanes in the PM period
