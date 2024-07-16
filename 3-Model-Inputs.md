@@ -45,6 +45,14 @@ PMHeadway | Headway in the PM period
 OPHeadway | Headway in the off-peak
 ProjID | This project ID is referenced by the TransitProjectList.csv in the   scenario folder and determines which routes are\|in each scenario.
 
+# Transit Stops
+
+Stop fields used by the model to build transit networks.
+
+Field | Description
+-- | --
+dwell_on | Dwell time (seconds) spent boarding at each stop
+dwell_off | Dwell time (seconds) spent alighting at each stop
 
 
 # Socioeconomic Data
